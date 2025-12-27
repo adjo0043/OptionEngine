@@ -1,0 +1,10 @@
+# Option Engine Configuration
+S=110.0
+K=100.0
+T=1.0
+v=0.2
+type=Call
+exercise=European
+yield_curve=0.5:0.04,1.0:0.05,2.0:0.055,5.0:0.06
+binomial_steps=1000
+mc_simulations=1000000
